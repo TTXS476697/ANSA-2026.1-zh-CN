@@ -1,0 +1,69 @@
+{
+ "created": "2026-12-29",
+ "files": {
+  "beta-gui.dll": {
+   "base_sha256": "dbc1c4667671c20a110fbf512dadaf09347a036d25d53112ad2e4ca7fe8a91df",
+   "size": 59870720,
+   "patches": [
+    {
+     "offset": "0x1474758",
+     "old_len": 16,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x147a860",
+     "old_len": 12,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x147a86c",
+     "old_len": 12,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x147a878",
+     "old_len": 16,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x147a958",
+     "old_len": 16,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x37104f0",
+     "old_len": 18,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x3710520",
+     "old_len": 18,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x3710550",
+     "old_len": 16,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x3710580",
+     "old_len": 18,
+     "new_sha_ok": true
+    },
+    {
+     "offset": "0x37105b0",
+     "old_len": 14,
+     "new_sha_ok": true
+    }
+   ],
+   "patched_sha256": "0362b18f8bdbd6ee4ae3e9e4639707ba9fd7cb1a7e6402e0cc6cf6227a5ea91e"
+  },
+  "beta-common.dll": {
+   "base_sha256": "f8e44819fbb5ef0fa567905d201757b2e7bcb55ffa78a235554fbbe5ecbe6e20",
+   "size": 7580672,
+   "patches": [],
+   "note": "text patch reverted: label doubles as filter key"
+  }
+ },
+ "applied_at": "2026-12-29 07:40:12"
+}

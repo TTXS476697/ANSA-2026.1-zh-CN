@@ -1,0 +1,190 @@
+{
+ "generated": "2026-12-29 11:36:35",
+ "changes": 48885,
+ "added": 48885,
+ "updated": 0,
+ "conflicts": 678,
+ "conflict_samples": [
+  {
+   "context": "all",
+   "source": "THIN MESHER",
+   "old": "薄壁\n网格",
+   "new": "薄壁网格"
+  },
+  {
+   "context": "all",
+   "source": "Thin Mesher",
+   "old": "薄壁\n网格",
+   "new": "薄壁网格"
+  },
+  {
+   "context": "all",
+   "source": "Thin mesher",
+   "old": "薄壁\n网格",
+   "new": "薄壁网格"
+  },
+  {
+   "context": "all",
+   "source": "Airfoil\nMesh",
+   "old": "翼型\n网格",
+   "new": "翼型网格"
+  },
+  {
+   "context": "all",
+   "source": "ALIGN\nTO\nMIDDLE",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "ALIGN TO MIDDLE",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align To Middle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align\nTo\nMiddle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align\nto\nmiddle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align to middle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align\nto\nMiddle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Align to Middle",
+   "old": "对齐\n中面",
+   "new": "对齐中面"
+  },
+  {
+   "context": "all",
+   "source": "Auto\nSplit",
+   "old": "自动\n分割",
+   "new": "自动分割"
+  },
+  {
+   "context": "all",
+   "source": "Change\nOrder",
+   "old": "更改\n阶次",
+   "new": "更改阶次"
+  },
+  {
+   "context": "all",
+   "source": "Check\nPockets",
+   "old": "检查\n凹槽",
+   "new": "检查凹槽"
+  },
+  {
+   "context": "all",
+   "source": "COLLAPSE AREA",
+   "old": "折叠\n区域",
+   "new": "折叠区域"
+  },
+  {
+   "context": "all",
+   "source": "Collapse Area",
+   "old": "折叠\n区域",
+   "new": "折叠区域"
+  },
+  {
+   "context": "all",
+   "source": "Collapse area",
+   "old": "折叠\n区域",
+   "new": "折叠区域"
+  },
+  {
+   "context": "all",
+   "source": "Convert To\nCurve",
+   "old": "转为\n曲线",
+   "new": "转为曲线"
+  },
+  {
+   "context": "all",
+   "source": "CREATE FILLET",
+   "old": "创建\n圆角",
+   "new": "创建圆角"
+  },
+  {
+   "context": "all",
+   "source": "Create\nFillet",
+   "old": "创建\n圆角",
+   "new": "创建圆角"
+  },
+  {
+   "context": "all",
+   "source": "Create Fillet",
+   "old": "创建\n圆角",
+   "new": "创建圆角"
+  },
+  {
+   "context": "all",
+   "source": "Create fillet",
+   "old": "创建\n圆角",
+   "new": "创建圆角"
+  },
+  {
+   "context": "all",
+   "source": "CREATE INTERFACE",
+   "old": "创建\n接口",
+   "new": "创建接口"
+  },
+  {
+   "context": "all",
+   "source": "Create Interface",
+   "old": "创建\n接口",
+   "new": "创建接口"
+  },
+  {
+   "context": "all",
+   "source": "Create interface",
+   "old": "创建\n接口",
+   "new": "创建接口"
+  },
+  {
+   "context": "all",
+   "source": "Create\nZones",
+   "old": "创建\n分区",
+   "new": "创建分区"
+  },
+  {
+   "context": "all",
+   "source": "Curvature\nDirection",
+   "old": "曲率\n方向",
+   "new": "曲率方向"
+  },
+  {
+   "context": "all",
+   "source": "Deform\nMap",
+   "old": "变形\n映射",
+   "new": "变形映射"
+  },
+  {
+   "context": "all",
+   "source": "Design\nMigrate",
+   "old": "设计\n迁移",
+   "new": "设计迁移"
+  }
+ ],
+ "qm_bytes": 15537724
+}

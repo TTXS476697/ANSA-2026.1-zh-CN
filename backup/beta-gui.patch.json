@@ -1,0 +1,30 @@
+{
+  "dll": "D:\\Program Files (x86)\\BETA_CAE_Systems\\shared_2026.1.0\\win64\\beta-gui.dll",
+  "original_sha256": "648de18f703a004dc58ab072b8a47ae2fc6b5e18b9529c3aa2ea8ed9bfde8a67",
+  "patches": [
+    {
+      "offset": "0x71c40",
+      "original": "0fb605b1d77b03c3",
+      "patched": "b801000000c39090",
+      "description": "isTranslationInstalled(): movzx eax,[...]; ret  ->  mov eax,1; ret; nop; nop"
+    },
+    {
+      "offset": "0x6e42f",
+      "original": "ba07000000",
+      "patched": "ba05000000",
+      "description": "startup default language length: mov edx,7 -> mov edx,5"
+    },
+    {
+      "offset": "0x1464c88",
+      "original": "456e676c69736800",
+      "patched": "7a682d434e000000",
+      "description": "startup default language literal: \"English\" -> \"zh-CN\""
+    },
+    {
+      "offset": "0x2b0f7b",
+      "original": "ff152f4c0801",
+      "patched": "b80100000090",
+      "description": "initTranslationFromCommandLine: call isLocalizationEnabled -> mov eax,1; nop"
+    }
+  ]
+}

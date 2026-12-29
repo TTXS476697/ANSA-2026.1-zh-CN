@@ -1,0 +1,16 @@
+# local DLL backups (created by install.py; never committed)
+backup/beta-gui.dll.orig
+backup/beta-common.dll.orig
+backup/orig_locales/
+backup/*.creo_old_*
+backup/*.creo_bad_*
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# misc
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+english	zh_CN	scope	note
+contact	接触	全局	不是“联系人/通讯录”；本轮修订 10 条
+contacts	接触	全局	
+assembly	装配	全局	不是“程序集/组件”（component 仍译“组件”）
+assembly point	装配点	全局	不是“集合点”
+cons	拓扑边	全局	ANSA 拓扑边实体；不是“缺点”
+map	映射	全局	不是“地图”；Map Block=映射块
+map block	映射块	全局	
+volume	体（网格模块）/ 体积（物理量）	分语境	Volume Mesh=体网格；液体体积、体积分数保持“体积”
+volume entities	体实体 / 体	网格模块	本轮 tooltip 统一为“体”
+volume mesh	体网格	全局	
+surface	曲面	全局	Surface Mesh=面网格；不是“表面”
+surface mesh	面网格	全局	
+edge	边	全局	不是“边缘”；leading edge=前缘（航空术语保留）
+skin	蒙皮	全局	不是“皮肤”
+shell	壳单元	全局	不是“壳/壳体/炮弹”
+solid	实体 / 实体单元	全局	
+mesh	网格	全局	
+element	单元	全局	不是“元素/图元”；集中质量单元
+node	节点	全局	
+property	属性	全局	
+freeze	冻结	全局	
+release	释放	全局	Release Highlights=新版本亮点；不是“发布”
+patch	补片 / 面片	全局	不是“补丁”；IGA shell patch=壳单元补片
+morph	变形	全局	1D Morph=1D 变形
+project	投影	全局	动词；不是“项目”
+box	盒体 / 框	全局	2D Box=2D 框；Hexa box=六面体框
+substructure	子结构	全局	不是“下部结构”
+load	载荷	全局	不是“荷载/负载”
+load case point	载荷工况点	全局	不是“工况积分”
+tria	三角形	全局	不是“三元组”
+watertight	水密	全局	不是“防水”
+contact table	接触表	全局	不是“联系表”
+component	组件	全局	连接器分量/组件语境保留
+leading edge	前缘	航空/网格	保留
+bearing	轴承单元	LS-DYNA	按模块语境

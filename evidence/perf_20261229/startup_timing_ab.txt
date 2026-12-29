@@ -1,0 +1,15 @@
+﻿ANSA 2026.1 启动耗时 A/B/C（2026-12-29 12:03–12:05，本机 Windows 2560x1440）
+方法：桌面快捷方式启动（英文用 ANSA 2026.1 (English).lnk = ansa64.bat --language en-US）；
+      轮询 EnumWindows，找可见的 Qt5152QWindowIcon 窗口（标题含 ANSA、宽>1000px）即记为主窗口出现；
+      每组 2 次，每次先 Stop-Process ansa_win64、静置 3–4 s；从 Start-Process 起到主窗口出现计墙钟。
+      同一时段、无其它 ANSA 实例、文件缓存已热；单次测量粒度约 0.1 s。
+
+A 当前全量变体版  zh-CN ansa.qm 15,537,724 B + ribbon_font.py 35,989 B
+   run1 wall=10.6 s (MAIN_AT 10.29)   run2 wall=10.4 s (MAIN_AT 10.29)
+B Abaqus 式回退版  zh-CN ansa.qm  1,956,781 B + ribbon_font.py 21,435 B
+   run1 wall=10.5 s (MAIN_AT 10.21)   run2 wall=10.4 s (MAIN_AT 10.29)
+C 英文原版模式    en-US ansa.qm  2,362,345 B + ribbon_font.py 21,435 B, --language en-US
+   run1 wall=10.5 s (MAIN_AT 10.22)   run2 wall=10.4 s (MAIN_AT 10.30)
+
+结论：到主窗口出现约 10.2–10.6 s，三组差异 <0.2 s（在噪声内）；15.5 MB 词典/全量变体没有可测的启动拖慢。
+测完已恢复全量变体版部署（ansa.qm SHA256 A509C234…，ribbon_font.py B2805A33…），verify.py PASS。

@@ -1,0 +1,22 @@
+ABAQUS_USE_LOCALIZATION='1'
+
+== locale.txt (zh_CN / dictionary mapping) ==
+  zh_CN = Configuration/Xresources/zh_CN/zh_CN_Dict.py
+  zh_CN = Configuration/Xresources/zh_CN/zh_CN_PyDict.py
+
+== dictionaries ==
+  zh_CN_Dict.py      UI       entries=28587  changed=23974  (83.9%) with_chinese=23839  kept_as_source=4613   bytes=3178614
+  zh_CN_PyDict.py    script   entries=4351   changed=231    ( 5.3%) with_chinese=228    kept_as_source=4120   bytes=503408
+  zh_CN_GuiLogDict.py GUI log  entries=1287   changed=0      ( 0.0%) with_chinese=0      kept_as_source=1287   bytes=79739
+
+== UI dictionary: examples kept as English ==
+  '  Threads per MPI process'
+  ' Adjust nodal coordinates'
+  '-------------------------'
+  'A0        (841 x 1189 mm)'
+  'A1        (594 x  841 mm)'
+  'A2        (420 x  594 mm)'
+  'A3        (297 x  420 mm)'
+  'A4        (210 x  297 mm)'
+
+interpretation: Abaqus zh_CN translates the UI dictionary broadly (83.9% changed) but leaves many technical/format/keyword strings as English, translates almost nothing in the script dictionary (5.3%) and nothing in the GUI-log dictionary (0.0%).

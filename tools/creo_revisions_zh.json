@@ -1,0 +1,4199 @@
+{
+ "generated": "2026-12-29",
+ "reference": "PTC Creo 10.0 official zh-CN resources (Common Files/text/chinese_cn)",
+ "ansa_ts": {
+  "changed_messages": 336,
+  "rules": {
+   "colon": 84,
+   "brand": 81,
+   "term": 96,
+   "ellipsis": 42,
+   "mnemonic": 36
+  },
+  "changes": [
+   {
+    "context": "all",
+    "source": "file name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "File Name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "File name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FILE NAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files Of Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FILES OF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Look In:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "LOOK IN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FIDELITY FLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface Displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE DISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface Domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE DOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface Fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE FIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface Path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE PATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Import Results...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Other ...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Close",
+    "old": "关闭",
+    "new": "关闭(&C)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Move",
+    "old": "移动",
+    "new": "移动(&M)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Restore",
+    "old": "还原",
+    "new": "还原(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Size",
+    "old": "尺寸",
+    "new": "尺寸(&S)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Ma&ximize",
+    "old": "最大化",
+    "new": "最大化(&X)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Mi&nimize",
+    "old": "最小化",
+    "new": "最小化(&N)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search for Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "file\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "File\nName:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "File\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FILE\nNAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files\nOf Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files Of\nType:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FILES\nOF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FILES OF\nTYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Look\nIn:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "LOOK\nIN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity\nFlow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow\nRun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FIDELITY\nFLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FIDELITY FLOW\nRUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\nDisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE\nDISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\nDomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE\nDOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\nFields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE\nFIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\nPath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "SURFACE\nPATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Import\nResults...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Other\n...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search\nfor Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search for\nFunctions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search for Functions,\nFilters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search for Functions, Filters\nand more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Search for Functions, Filters and\nmore...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Open",
+    "old": "打开",
+    "new": "打开(&O)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Open...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Open ...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Open...",
+    "old": "打开",
+    "new": "打开(&O)...",
+    "rules": [
+     "ellipsis",
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Drop files here to open...",
+    "old": "将文件拖到此处打开",
+    "new": "将文件拖到此处打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Sync Setup",
+    "old": "Flow同步设置",
+    "new": "Fidelity Flow 同步设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Visual Studio Code",
+    "old": "VSCode",
+    "new": "Visual Studio Code",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Physics",
+    "old": "Flow物理",
+    "new": "Fidelity Flow 物理",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow",
+    "old": "FidelityFlow",
+    "new": "Fidelity Flow",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Boundaries",
+    "old": "Flow边界",
+    "new": "Fidelity Flow 边界",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FMVSS 201U",
+    "old": "FMVSS201U",
+    "new": "FMVSS 201U",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Outputs",
+    "old": "Flow输出",
+    "new": "Fidelity Flow 输出",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Interfaces",
+    "old": "Flow接口",
+    "new": "Fidelity Flow 接口",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Validate Setup",
+    "old": "Flow验证设置",
+    "new": "Fidelity Flow 验证设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Materials",
+    "old": "Flow材料",
+    "new": "Fidelity Flow 材料",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "FMVSS 226",
+    "old": "FMVSS226",
+    "new": "FMVSS 226",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Controls",
+    "old": "Flow控制",
+    "new": "Fidelity Flow 控制",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Globals",
+    "old": "Flow全局",
+    "new": "Fidelity Flow 全局",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Initial Conditions",
+    "old": "Flow初始条件",
+    "new": "Fidelity Flow 初始条件",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "Fidelity Flow Regions",
+    "old": "Flow区域",
+    "new": "Fidelity Flow 区域",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Recent places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Recent Places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Bookmarks",
+    "old": "书签",
+    "new": "书签(&B)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "all",
+    "source": "&Places",
+    "old": "位置",
+    "new": "位置(&P)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "file name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "File Name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "File name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FILE NAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files Of Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FILES OF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Look In:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "LOOK IN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FIDELITY FLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface Displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE DISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface Domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE DOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface Fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE FIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface Path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE PATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Import Results...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Other ...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Close",
+    "old": "关闭",
+    "new": "关闭(&C)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Move",
+    "old": "移动",
+    "new": "移动(&M)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Restore",
+    "old": "还原",
+    "new": "还原(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Size",
+    "old": "尺寸",
+    "new": "尺寸(&S)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Ma&ximize",
+    "old": "最大化",
+    "new": "最大化(&X)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Mi&nimize",
+    "old": "最小化",
+    "new": "最小化(&N)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search for Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "file\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "File\nName:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "File\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FILE\nNAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files\nOf Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files Of\nType:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FILES\nOF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FILES OF\nTYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Look\nIn:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "LOOK\nIN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "",
+    "source": "fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity\nFlow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow\nRun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FIDELITY\nFLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FIDELITY FLOW\nRUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\nDisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE\nDISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\nDomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE\nDOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\nFields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE\nFIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "",
+    "source": "surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\nPath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "SURFACE\nPATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Import\nResults...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Other\n...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search\nfor Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search for\nFunctions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search for Functions,\nFilters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search for Functions, Filters\nand more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Search for Functions, Filters and\nmore...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Open",
+    "old": "打开",
+    "new": "打开(&O)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Open...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Open ...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Open...",
+    "old": "打开",
+    "new": "打开(&O)...",
+    "rules": [
+     "ellipsis",
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Drop files here to open...",
+    "old": "将文件拖到此处打开",
+    "new": "将文件拖到此处打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Sync Setup",
+    "old": "Flow同步设置",
+    "new": "Fidelity Flow 同步设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Visual Studio Code",
+    "old": "VSCode",
+    "new": "Visual Studio Code",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Physics",
+    "old": "Flow物理",
+    "new": "Fidelity Flow 物理",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow",
+    "old": "FidelityFlow",
+    "new": "Fidelity Flow",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Boundaries",
+    "old": "Flow边界",
+    "new": "Fidelity Flow 边界",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FMVSS 201U",
+    "old": "FMVSS201U",
+    "new": "FMVSS 201U",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Outputs",
+    "old": "Flow输出",
+    "new": "Fidelity Flow 输出",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Interfaces",
+    "old": "Flow接口",
+    "new": "Fidelity Flow 接口",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Validate Setup",
+    "old": "Flow验证设置",
+    "new": "Fidelity Flow 验证设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Materials",
+    "old": "Flow材料",
+    "new": "Fidelity Flow 材料",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "FMVSS 226",
+    "old": "FMVSS226",
+    "new": "FMVSS 226",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Controls",
+    "old": "Flow控制",
+    "new": "Fidelity Flow 控制",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Globals",
+    "old": "Flow全局",
+    "new": "Fidelity Flow 全局",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Initial Conditions",
+    "old": "Flow初始条件",
+    "new": "Fidelity Flow 初始条件",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "Fidelity Flow Regions",
+    "old": "Flow区域",
+    "new": "Fidelity Flow 区域",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Recent places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Recent Places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Bookmarks",
+    "old": "书签",
+    "new": "书签(&B)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "",
+    "source": "&Places",
+    "old": "位置",
+    "new": "位置(&P)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "file name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "File Name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "File name:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FILE NAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files Of Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files of type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FILES OF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Look In:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Look in:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "LOOK IN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity flow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FIDELITY FLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface Displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface displacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE DISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface Domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface domain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE DOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface Fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface fields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE FIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface Path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface path",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE PATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Import Results...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Other ...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Close",
+    "old": "关闭",
+    "new": "关闭(&C)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Move",
+    "old": "移动",
+    "new": "移动(&M)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Restore",
+    "old": "还原",
+    "new": "还原(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Size",
+    "old": "尺寸",
+    "new": "尺寸(&S)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Ma&ximize",
+    "old": "最大化",
+    "new": "最大化(&X)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Mi&nimize",
+    "old": "最小化",
+    "new": "最小化(&N)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search for Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "file\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "File\nName:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "File\nname:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FILE\nNAME:",
+    "old": "文件名",
+    "new": "文件名：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files\nOf Type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files Of\nType:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files\nof type:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Files of\ntype:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FILES\nOF TYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FILES OF\nTYPE:",
+    "old": "文件类型",
+    "new": "文件类型：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Look\nIn:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Look\nin:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "LOOK\nIN:",
+    "old": "查找位置",
+    "new": "查找位置：",
+    "rules": [
+     "colon"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity\nFlow Run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow\nRun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity\nflow run",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity flow\nrun",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FIDELITY\nFLOW RUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FIDELITY FLOW\nRUN",
+    "old": "FidelityFlow运行",
+    "new": "Fidelity Flow 运行",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\nDisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\ndisplacement",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE\nDISPLACEMENT",
+    "old": "表面位移",
+    "new": "曲面位移",
+    "rules": [
+     "term:表面位移"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\nDomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\ndomain",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE\nDOMAIN",
+    "old": "表面域",
+    "new": "曲面域",
+    "rules": [
+     "term:表面域"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\nFields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\nfields",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE\nFIELDS",
+    "old": "表面场",
+    "new": "曲面场",
+    "rules": [
+     "term:表面场"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\nPath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Surface\npath",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "SURFACE\nPATH",
+    "old": "表面路径",
+    "new": "曲面路径",
+    "rules": [
+     "term:表面路径"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Import\nResults...",
+    "old": "导入结果",
+    "new": "导入结果...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Other\n...",
+    "old": "其他",
+    "new": "其他...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search\nfor Functions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search for\nFunctions, Filters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search for Functions,\nFilters and more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search for Functions, Filters\nand more...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Search for Functions, Filters and\nmore...",
+    "old": "搜索功能、过滤器等",
+    "new": "搜索功能、过滤器等...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Open",
+    "old": "打开",
+    "new": "打开(&O)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Open...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Open ...",
+    "old": "打开",
+    "new": "打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Open...",
+    "old": "打开",
+    "new": "打开(&O)...",
+    "rules": [
+     "ellipsis",
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Drop files here to open...",
+    "old": "将文件拖到此处打开",
+    "new": "将文件拖到此处打开...",
+    "rules": [
+     "ellipsis"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Sync Setup",
+    "old": "Flow同步设置",
+    "new": "Fidelity Flow 同步设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Visual Studio Code",
+    "old": "VSCode",
+    "new": "Visual Studio Code",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Physics",
+    "old": "Flow物理",
+    "new": "Fidelity Flow 物理",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow",
+    "old": "FidelityFlow",
+    "new": "Fidelity Flow",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Boundaries",
+    "old": "Flow边界",
+    "new": "Fidelity Flow 边界",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FMVSS 201U",
+    "old": "FMVSS201U",
+    "new": "FMVSS 201U",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Outputs",
+    "old": "Flow输出",
+    "new": "Fidelity Flow 输出",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Interfaces",
+    "old": "Flow接口",
+    "new": "Fidelity Flow 接口",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Validate Setup",
+    "old": "Flow验证设置",
+    "new": "Fidelity Flow 验证设置",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Materials",
+    "old": "Flow材料",
+    "new": "Fidelity Flow 材料",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "FMVSS 226",
+    "old": "FMVSS226",
+    "new": "FMVSS 226",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Controls",
+    "old": "Flow控制",
+    "new": "Fidelity Flow 控制",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Globals",
+    "old": "Flow全局",
+    "new": "Fidelity Flow 全局",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Initial Conditions",
+    "old": "Flow初始条件",
+    "new": "Fidelity Flow 初始条件",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "Fidelity Flow Regions",
+    "old": "Flow区域",
+    "new": "Fidelity Flow 区域",
+    "rules": [
+     "brand"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Recent places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Recent Places",
+    "old": "最近位置",
+    "new": "最近位置(&R)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Bookmarks",
+    "old": "书签",
+    "new": "书签(&B)",
+    "rules": [
+     "mnemonic"
+    ]
+   },
+   {
+    "context": "B_Translator",
+    "source": "&Places",
+    "old": "位置",
+    "new": "位置(&P)",
+    "rules": [
+     "mnemonic"
+    ]
+   }
+  ]
+ },
+ "tooltips": {
+  "changed_descriptions": 229,
+  "stats": {
+   "changed": 229,
+   "override": 122,
+   "rule": 196,
+   "zero-width": 2
+  },
+  "changes": [
+   {
+    "key": "Box Morph>Create>2D Morph>Hatches",
+    "old": "使用现有的 3D 变形面创建新的 2D Morph",
+    "new": "使用现有的 3D 变形面创建新的 2D 变形"
+   },
+   {
+    "key": "3D Morph Box>Direct Edit>Adjust",
+    "old": "该工具对变形体积进行修改操作",
+    "new": "该工具用于修改变形体"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>AN.SURF",
+    "old": "分析表面的管理和定义",
+    "new": "分析曲面的管理和定义"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ABAQUS>CONTACT>CONTACT_PAIR>TIE",
+    "old": "联系人的定义和管理",
+    "new": "接触的定义和管理"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ABAQUS>CONTACT>CONTACT_PROPERTY_ASSIGNMENT",
+    "old": "定义联系人的属性",
+    "new": "定义接触的属性"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>SECTION",
+    "old": "切割表面的管理和定义以及表面上的积分量的输出",
+    "new": "切割曲面的管理和定义以及曲面上的积分量的输出"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>SLOAD",
+    "old": "下部结构荷载的定义",
+    "new": "子结构载荷的定义"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>SURFACE INTERACTION",
+    "old": "表面交互属性的定义和管理",
+    "new": "面交互属性的定义和管理"
+   },
+   {
+    "key": "ABAQUS>AUXILIARIES>SURFACE PROPERTY ASSIGNMENT",
+    "old": "定义接触面的表面属性",
+    "new": "为接触定义曲面属性"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ABAQUS>CONTACT>SURFACE_SMOOTHING",
+    "old": "表面平滑的定义和管理",
+    "new": "曲面平滑的定义和管理"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ABAQUS>BOUNDARY>D EM POTENTIAL",
+    "old": "去分配表面磁矢量势的定义",
+    "new": "分布曲面磁矢量势的定义"
+   },
+   {
+    "key": "ABAQUS>CONSTRAINTs>INFO",
+    "old": "有关限制的信息",
+    "new": "约束信息"
+   },
+   {
+    "key": "ABAQUS>ELEMENTs>SURF",
+    "old": "定义一般表面单元",
+    "new": "定义一般面单元"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ABAQUS>LOAD>CONNECTOR LOAD>Set",
+    "old": "连接器单元中相对运动的可用组件的负载规范",
+    "new": "指定连接器单元中相对运动的可用分量的载荷"
+   },
+   {
+    "key": "ACTRAN>ANALYSIS>LOADCASE",
+    "old": "创建和编辑荷载工况",
+    "new": "创建和编辑载荷工况"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ADVENTURECluster>CONTACT_PAIR>Interference",
+    "old": "联系人的定义和管理",
+    "new": "接触的定义和管理"
+   },
+   {
+    "key": "ADVENTURECluster>CONSTRAINTS>INFO",
+    "old": "有关限制的信息",
+    "new": "约束信息"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>ANSYS>CONTACT>Flanges",
+    "old": "联系人定义和管理",
+    "new": "接触的定义和管理"
+   },
+   {
+    "key": "ANSYS>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "ANSYS>LOADs>SFBEAM>List",
+    "old": "在梁和管单元上施加表面载荷",
+    "new": "在梁和管单元上施加面载荷"
+   },
+   {
+    "key": "ANSYS>LOADs>SFE>RDSF>List",
+    "old": "在壳单元或实体单元的面上应用表面载荷",
+    "new": "在壳单元或实体单元的面上施加面载荷"
+   },
+   {
+    "key": "MENUBAR>Assembly>Define Connection>Seamlines",
+    "old": "在自动识别的候选焊接位置上生成接缝线，并在选定的边缘上直接进行有限元表示",
+    "new": "在自动识别的候选焊接位置上生成接缝线，并在选定的边上直接进行有限元表示"
+   },
+   {
+    "key": "MENUBAR>Assembly>Subsystem Assemblies>Assembly Point",
+    "old": "创建新的集合点并管理现有的集合点",
+    "new": "创建新的装配点并管理现有的装配点"
+   },
+   {
+    "key": "MENUBAR>Assembly>Subsystem Assemblies>Assembly Point>Location",
+    "old": "在特定位置创建新的集合点",
+    "new": "在特定位置创建新的装配点"
+   },
+   {
+    "key": "Box Morph>Morphing>Fit>To Surfaces",
+    "old": "表面投影变形边",
+    "new": "将变形边投影到曲面"
+   },
+   {
+    "key": "Box Morph>Topology>Split",
+    "old": "将变形盒拆分为更小的、相连的 Morph",
+    "new": "将变形盒拆分为更小的、相连的变形"
+   },
+   {
+    "key": "CROSS>Hot Points>Mult.Project",
+    "old": "CONS、面或 3D 曲线上的项目热点、3D 点、焊点等",
+    "new": "将热点、3D 点、焊点等投影到拓扑边、面或 3D 曲线上"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Release Solids",
+    "old": "如果体积边界是网格面，则从体积中释放实体并从体积边界中释放壳",
+    "new": "若体边界为已划分网格的面，则从体中释放实体，并从体边界释放壳单元"
+   },
+   {
+    "key": "TOPO>Faces>Flange>Corner",
+    "old": "将自由边缘转变为尖角",
+    "new": "将自由边转变为尖角"
+   },
+   {
+    "key": "TOPO>Faces>Flange>Corner Mark",
+    "old": "插入两个热点以标记自由圆形边缘",
+    "new": "插入两个热点以标记自由圆形边"
+   },
+   {
+    "key": "MESH>Shell Mesh>Intersect>Fuse Panels",
+    "old": "该功能通过将一个表面的节点投影到另一个表面，然后在它们之间创建 STL 网格来解决 FE 单元之间的融合问题",
+    "new": "该功能通过将一个曲面的节点投影到另一个曲面，然后在它们之间创建 STL 网格来解决 FE 单元之间的融合问题"
+   },
+   {
+    "key": "Design>Modify Geometry>Edge2Perimeter",
+    "old": "沿着选定的单元边缘或垫圈剪切宏",
+    "new": "沿选定的单元边或垫圈切割宏区域"
+   },
+   {
+    "key": "Design>Topology>Paste>Cons/FE Edges",
+    "old": "粘贴缺点/FE 边",
+    "new": "粘贴拓扑边/FE 边"
+   },
+   {
+    "key": "Surface Mesh>Edit Mesh>Paste",
+    "old": "粘贴节点并折叠单元边缘",
+    "new": "粘贴节点并折叠单元边"
+   },
+   {
+    "key": "Retopology>Edit SubD>Fit on Surface",
+    "old": "将 SubD 拟合到目标表面",
+    "new": "将 SubD 拟合到目标曲面"
+   },
+   {
+    "key": "Hexa Block>Association>Edges>Fit to Edges",
+    "old": "使盒边缘适合目标几何形状",
+    "new": "使盒体边贴合目标几何"
+   },
+   {
+    "key": "Hexa Block>Association>Edges>Project to Edges",
+    "old": "使盒边缘适合目标几何形状",
+    "new": "使盒体边贴合目标几何"
+   },
+   {
+    "key": "Hexa Block>Association>Edges>Project to Surfs",
+    "old": "使盒边缘适合目标几何形状",
+    "new": "使盒体边贴合目标几何"
+   },
+   {
+    "key": "HEXA BLOCK>Boxes>Collapse",
+    "old": "折叠六面体框边缘以生成五面体框",
+    "new": "折叠六面体框边以生成五面体框"
+   },
+   {
+    "key": "Hexa Block>Modify>Control Points>Insert",
+    "old": "在选定的框边缘插入控制点",
+    "new": "在选定的框边插入控制点"
+   },
+   {
+    "key": "HEXA BLOCK>Control Points>Number",
+    "old": "操纵选定框边缘上的控制点数量",
+    "new": "控制所选框边上的控制点数量"
+   },
+   {
+    "key": "HEXA BLOCK>Edges>Blend",
+    "old": "混合选定框边缘的尺寸分布",
+    "new": "混合选定框边的尺寸分布"
+   },
+   {
+    "key": "HEXA BLOCK>Edges>Init",
+    "old": "重置选定框边缘上的节点分布",
+    "new": "重置选定框边上的节点分布"
+   },
+   {
+    "key": "HEXA BLOCK>Edges>Info",
+    "old": "显示有关框边缘的信息",
+    "new": "显示有关框边的信息"
+   },
+   {
+    "key": "HEXA BLOCK>Edges>Scale",
+    "old": "放大/缩小选定框边缘上的节点数",
+    "new": "放大/缩小选定框边上的节点数"
+   },
+   {
+    "key": "HEXA BLOCK>Edges>Uneven Num",
+    "old": "在相对的盒边缘分配不均匀的节点数",
+    "new": "为相对的盒体边指定不等的节点数"
+   },
+   {
+    "key": "HEXA BLOCK>Modification>Match",
+    "old": "将源框边缘的形状与目标边缘或曲线匹配",
+    "new": "将源框边的形状与目标边或曲线匹配"
+   },
+   {
+    "key": "HEXA BLOCK>Modification>Project",
+    "old": "将控制点投影到框边缘或曲面",
+    "new": "将控制点投影到框边或曲面"
+   },
+   {
+    "key": "HEXA BLOCK>Modification>Redistribute",
+    "old": "沿着盒边缘链重新分配分割",
+    "new": "沿着盒边链重新分配分割"
+   },
+   {
+    "key": "Hexa Block>Modify>Slide>On Edges",
+    "old": "在框边缘滑动控制点",
+    "new": "在框边滑动控制点"
+   },
+   {
+    "key": "HEXA BLOCK>Shell Mesh>Freeze/Un",
+    "old": "锁定/解锁盒表面条件",
+    "new": "锁定/解锁盒体曲面条件"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Auto CFD",
+    "old": "控制选定框边缘上的节点分布",
+    "new": "控制选定框边上的节点分布"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Length",
+    "old": "指定选定框边缘上的单元长度",
+    "new": "指定选定框边上的单元长度"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Manual",
+    "old": "控制选定框边缘上的节点分布",
+    "new": "控制选定框边上的节点分布"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Num _/-",
+    "old": "增加/减少选定框边缘上的节点数",
+    "new": "增加/减少选定框边上的节点数"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Number",
+    "old": "集合选定框边缘上的节点数",
+    "new": "设置所选框边上的节点数"
+   },
+   {
+    "key": "Hexa Block>Numbering>Spacing>Ortho",
+    "old": "控制选定框边缘上的节点分布",
+    "new": "控制选定框边上的节点分布"
+   },
+   {
+    "key": "Hexa Block>Surface Mesh>Surface Generators>Map",
+    "old": "生成地图壳单元网格",
+    "new": "生成映射壳单元网格"
+   },
+   {
+    "key": "HEXA BLOCK>Volume Mesh>List",
+    "old": "启用体积实体的处理",
+    "new": "启用体对象的处理"
+   },
+   {
+    "key": "Hexa Block>Volume Mesh>Volume Generators>Pure",
+    "old": "为与地图壳单元网格划分网格的盒生成六面体网格",
+    "new": "为使用映射壳单元网格的盒体生成六面体网格"
+   },
+   {
+    "key": "IMPETUS>AUXILIARIES>CONTROL",
+    "old": "解决方案控制和技术的定义",
+    "new": "求解控制和技术的定义"
+   },
+   {
+    "key": "IMPETUS>LOAD>DELETE",
+    "old": "删除应用的荷载实体",
+    "new": "删除已施加的载荷实体"
+   },
+   {
+    "key": "KINETICS>Contacts>Contact",
+    "old": "定义联系人",
+    "new": "定义接触"
+   },
+   {
+    "key": "KINETICS>Contacts>List",
+    "old": "显示所有现有联系人的列表",
+    "new": "显示所有现有接触的列表"
+   },
+   {
+    "key": "KINETICS>Draw Mode>Contact",
+    "old": "根据实体所属的 CONTACT 定义为实体着色",
+    "new": "根据实体所属的接触定义为其着色"
+   },
+   {
+    "key": "LS-DYNA>AUXILIARIES>CONTACT>Surface to Surface",
+    "old": "联系人的定义和管理",
+    "new": "接触的定义和管理"
+   },
+   {
+    "key": "LS-DYNA>AUXILIARIES>HEX_SPW>New",
+    "old": "缺陷六角点焊组件的定义和管理",
+    "new": "已定义的六面体点焊装配的定义和管理"
+   },
+   {
+    "key": "LS-DYNA>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "LS-DYNA>ELEMENT>MASS",
+    "old": "定义集中质量元",
+    "new": "定义集中质量单元"
+   },
+   {
+    "key": "LS-DYNA>LOAD>DENSDEPTH",
+    "old": "荷载密度深度的定义",
+    "new": "载荷密度深度的定义"
+   },
+   {
+    "key": "LS-DYNA>LOAD>SHELL",
+    "old": "在表面单元上施加压力载荷",
+    "new": "在面单元上施加压力载荷"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>MARC>CONTACT>CON TABLE",
+    "old": "CON TABLE 实体的定义。该函数可用于定义联系表的内容",
+    "new": "CON TABLE 实体的定义。该函数可用于定义接触表的内容"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>MARC>CONTACT>CONTACT TABLE",
+    "old": "覆盖 CONTACT 选项上提供的信息，以允许用户提供有关机构交互的更多详细信息",
+    "new": "覆盖 CONTACT 选项提供的信息，以便用户提供关于接触交互的更详细信息"
+   },
+   {
+    "key": "MARC>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>MARC>LOAD>DIST LOADS>Set",
+    "old": "定义压力（表面和体积）载荷。距离载荷在 ANSA 中用一个短的单绿色箭头表示",
+    "new": "定义压力（面和体）载荷。分布载荷在 ANSA 中用一个短的单绿色箭头表示"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>New>MARC>LOAD>FILMS>Set",
+    "old": "定义薄膜系数和相关的水槽温度",
+    "new": "定义膜系数及相应的汇温度"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>Damping Patch",
+    "old": "创建壳单元的阻尼补丁",
+    "new": "创建壳单元的阻尼补片"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>Graph View",
+    "old": "跟踪程序集的连接信息",
+    "new": "跟踪装配的连接信息"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>MetaDB",
+    "old": "来自 META 数据库的地图结果",
+    "new": "映射来自 META 数据库的结果"
+   },
+   {
+    "key": "MENUBAR>File>Output model definition",
+    "old": "将当前打开的程序集的层次结构树输出到 stpx 或 plmxml 文件",
+    "new": "将当前打开的装配的层次结构树输出到 stpx 或 plmxml 文件"
+   },
+   {
+    "key": "MENUBAR>File>Output model definition>AP242 tree",
+    "old": "将当前打开的程序集的层次结构树输出到符合AP 242标准的stpx文件",
+    "new": "将当前打开的装配的层次结构树输出到符合AP 242标准的stpx文件"
+   },
+   {
+    "key": "MENUBAR>File>Output model definition>FATXML tree",
+    "old": "将当前打开的程序集的层次结构树输出到FATXML格式文件",
+    "new": "将当前打开的装配的层次结构树输出到FATXML格式文件"
+   },
+   {
+    "key": "MENUBAR>File>Output model definition>PLMXML tree",
+    "old": "将当前打开的程序集的层次结构树输出到plmxml文件",
+    "new": "将当前打开的装配的层次结构树输出到plmxml文件"
+   },
+   {
+    "key": "MENUBAR>Help>Release Highlights",
+    "old": "展示发布的亮点",
+    "new": "展示新版本的亮点"
+   },
+   {
+    "key": "MENUBAR>Picking Options>Axes",
+    "old": "控制拾取定义轴的实体的能力（缺点、边、曲线等）",
+    "new": "控制拾取定义轴的实体的能力（拓扑边、边、曲线等）"
+   },
+   {
+    "key": "MENUBAR>Utilities>Results",
+    "old": "根据结果​​对模型应用特殊可视化",
+    "new": "根据结果对模型应用特殊可视化"
+   },
+   {
+    "key": "MESH>Elements>Wrap",
+    "old": "在可能具有 FEM 和/或宏的组件周围创建防水面网格",
+    "new": "在包含 FEM 和/或宏区域的装配体周围创建水密面网格"
+   },
+   {
+    "key": "MESH>Elements>Patch",
+    "old": "根据模型角​​度快速创建补丁",
+    "new": "根据模型角度快速创建补片"
+   },
+   {
+    "key": "Surface Mesh>Edit Mesh>Split to Trias",
+    "old": "将四边形壳单元拆分为三元组",
+    "new": "将四边形壳单元拆分为三角形单元"
+   },
+   {
+    "key": "MESH>Elements>Vol.Shell",
+    "old": "从体积单元面定义新的壳单元",
+    "new": "从体单元的面定义新的壳单元"
+   },
+   {
+    "key": "MESH>Elements>Old Wrap",
+    "old": "在可能具有 FEM 和/或宏的组件周围创建防水面网格",
+    "new": "在包含 FEM 和/或宏区域的装配体周围创建水密面网格"
+   },
+   {
+    "key": "MESH>Grids>MV Surf",
+    "old": "在宏区域的表面（或 FE 模型网格表面）上或沿宏区域的边界段移动单个网格节点",
+    "new": "在宏区域的曲面（或 FE 模型网格曲面）上或沿宏区域的边界段移动单个网格节点"
+   },
+   {
+    "key": "MESH>Hot Points>Project",
+    "old": "项目热点",
+    "new": "投影热点"
+   },
+   {
+    "key": "MESH>Macros>Edge2Perimeter",
+    "old": "沿着选定的单元边缘或垫圈剪切宏",
+    "new": "沿选定的单元边或垫圈切割宏区域"
+   },
+   {
+    "key": "MESH>Mesh Generation>Erase",
+    "old": "删除宏区域的 shell 单元",
+    "new": "删除宏区域的壳单元"
+   },
+   {
+    "key": "MESH>Mesh Generation>Map",
+    "old": "地图网格划分方法",
+    "new": "映射网格划分方法"
+   },
+   {
+    "key": "MESH>Mesh Generation>Spot Mesh",
+    "old": "网格划分算法适用于表面具有“焊点”节点的宏区域",
+    "new": "网格划分算法适用于曲面具有“焊点”节点的宏区域"
+   },
+   {
+    "key": "MESH>Octree>Size field",
+    "old": "控制表面和体网格的单元长度和生长速率",
+    "new": "控制曲面和体网格的单元长度和生长速率"
+   },
+   {
+    "key": "MESH>Octree>Voxel",
+    "old": "在识别的体积中创建体素网格",
+    "new": "在确定的体中创建体素网格"
+   },
+   {
+    "key": "Surface Mesh>Watertight>Wrap",
+    "old": "在可能具有 FEM 和/或宏的组件周围创建防水面网格",
+    "new": "在包含 FEM 和/或宏区域的装配体周围创建水密面网格"
+   },
+   {
+    "key": "MESH>Shell Mesh>Collapse",
+    "old": "根据用户定义的高度折叠单元边缘",
+    "new": "根据用户定义的高度折叠单元边"
+   },
+   {
+    "key": "MESH>SHELL MESH>RM.TRIAS",
+    "old": "删除三元组单元以生成 MAP 四边形网格",
+    "new": "删除三角形单元以生成映射四边形网格"
+   },
+   {
+    "key": "MESH>Shell Mesh>Zone Cut",
+    "old": "在选定单元边缘周围创建区域",
+    "new": "在选定单元边周围创建区域"
+   },
+   {
+    "key": "Surface Mesh>Tools>Create Zones",
+    "old": "在选定单元边缘周围创建区域",
+    "new": "在选定单元边周围创建区域"
+   },
+   {
+    "key": "MESH>Volumes>Comp.Skin",
+    "old": "对皮肤修改进行自动非结构化体积重新划分网格（手动和自动）",
+    "new": "修改蒙皮后自动重划非结构化体网格（手动/自动）"
+   },
+   {
+    "key": "MESH>Volumes>Define",
+    "old": "体积实体的定义",
+    "new": "体的定义"
+   },
+   {
+    "key": "MESH>Volumes>Delete",
+    "old": "删除卷实体",
+    "new": "删除体"
+   },
+   {
+    "key": "MESH>Volumes>Extrude",
+    "old": "从壳网格生成六面体和/或五面体体积单元",
+    "new": "从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "MESH>Volumes>Map",
+    "old": "通过将源壳集引向目标集，在具有相似几何形状和壳网格的多个结构上生成六面体和/或五面体单元体积",
+    "new": "通过将源壳集引导至目标集，在多个几何与壳网格相似的结构上生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>Octree>Voxel",
+    "old": "在识别的体积中创建体素网格",
+    "new": "在确定的体中创建体素网格"
+   },
+   {
+    "key": "VOLUME MESH>Octree>Wrap",
+    "old": "在装配体周围创建防水的三角形面网格",
+    "new": "在装配体周围创建水密三角形面网格"
+   },
+   {
+    "key": "MESH>Volumes>Remesh",
+    "old": "使用上次使用的算法重新划分定义的体积",
+    "new": "使用上次使用的算法重新划分已定义体的网格"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Generate Mesh",
+    "old": "对定义的体积进行网格划分/重新网格划分",
+    "new": "对已定义的体划分/重新划分网格"
+   },
+   {
+    "key": "Middle Mesh>Utilities>Constraints",
+    "old": "处理所有 Align 约束。对齐约束是通过Middle Mesh>Generate创建的",
+    "new": "处理所有对齐约束。对齐约束通过“中面网格 > 生成”创建"
+   },
+   {
+    "key": "Midsurface>AUXILIARIES>INSPECT",
+    "old": "检查表面壳单元的中间位置并可视化可能的错误",
+    "new": "检查曲面壳单元的中面位置并可视化可能出现的错误"
+   },
+   {
+    "key": "MORPH>Boxes>1D Morph>Middle",
+    "old": "创建 1D MORPH",
+    "new": "创建 1D 变形"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Form",
+    "old": "形成 FE 或面，同时保持其截面",
+    "new": "成形 FE 或面，同时保持其截面"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Morph Contact",
+    "old": "创建变形联系人实体",
+    "new": "创建变形接触实体"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Depress",
+    "old": "创建局部凹陷单元表面",
+    "new": "创建局部凹陷单元曲面"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Hat Flange",
+    "old": "将法兰（FE 或几何）调整为下方表面的形状",
+    "new": "将法兰（FE 或几何）调整为下方曲面的形状"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Holes-Tubes>Tubes",
+    "old": "修改 FE 表面上的孔尺寸",
+    "new": "修改 FE 曲面上的孔尺寸"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Sculpting",
+    "old": "壳单元表面的交互式平滑以及额外材料的添加/去除",
+    "new": "壳单元曲面的交互式平滑以及额外材料的添加/去除"
+   },
+   {
+    "key": "MORPH>Direct Morphing>Slide Member",
+    "old": "将构件滑到底层表面上",
+    "new": "将构件滑到底层曲面上"
+   },
+   {
+    "key": "MENUBAR>Box Draw>Box Shadow",
+    "old": "启用或停用盒体表面上的阴影",
+    "new": "启用或停用盒体曲面上的阴影"
+   },
+   {
+    "key": "MENUBAR>Box Draw>Skin",
+    "old": "控制盒体结构内表面的可见性",
+    "new": "控制盒体结构内曲面的可见性"
+   },
+   {
+    "key": "MORPH>Edges>Info",
+    "old": "查询变形边缘信息",
+    "new": "查询变形边信息"
+   },
+   {
+    "key": "MORPH>Box Morphing>Match",
+    "old": "将框边缘形状与目标曲线或边缘相匹配",
+    "new": "将框边形状与目标曲线或边相匹配"
+   },
+   {
+    "key": "MORPH>Box Morphing>Fit>To Surfs",
+    "old": "将变形边安装到目标曲线或将它们投影到目标表面上",
+    "new": "将变形边贴合到目标曲线，或将它们投影到目标曲面"
+   },
+   {
+    "key": "NASTRAN>AUXILIARIES>BCTADD",
+    "old": "将表面到表面的接触集定义为 BGSET 条目上定义的接触集的并集",
+    "new": "将曲面到曲面的接触集定义为 BGSET 条目上定义的接触集的并集"
+   },
+   {
+    "key": "NASTRAN>AUXILIARIES>BGADD",
+    "old": "定义表面到表面的胶组组合",
+    "new": "定义曲面到曲面的胶接组组合"
+   },
+   {
+    "key": "NASTRAN>AUXILIARIES>D.PATCHES",
+    "old": "创建壳单元的阻尼补丁",
+    "new": "创建壳单元的阻尼补片"
+   },
+   {
+    "key": "MENUBAR>Analysis Tools>Interface Point>LC_POINT>On Holes (auto)",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "NASTRAN>BCs>MFLUID",
+    "old": "液量属性",
+    "new": "流体体积属性"
+   },
+   {
+    "key": "NASTRAN>BCs>SUPORT",
+    "old": "定义确定反应 D.O.F.在免费的身体分析中",
+    "new": "在自由体分析中定义确定的反力自由度"
+   },
+   {
+    "key": "NASTRAN>ELEMENTs>CBEND",
+    "old": "定义曲梁或管图元连接",
+    "new": "定义曲梁或管单元连接"
+   },
+   {
+    "key": "NASTRAN>OPTISTRUCT>SURF",
+    "old": "表面（SURF）",
+    "new": "曲面（SURF）"
+   },
+   {
+    "key": "OPTISTRUCT>AUXILIARIES>CONTPRM",
+    "old": "定义所有联系人的默认属性并设置参数",
+    "new": "定义所有接触和集合参数的默认属性"
+   },
+   {
+    "key": "OPTISTRUCT>AUXILIARIES>D.PATCHES",
+    "old": "创建壳单元的阻尼补丁",
+    "new": "创建壳单元的阻尼补片"
+   },
+   {
+    "key": "OPTISTRUCT>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "OPTISTRUCT>AUXILIARIES>SURF",
+    "old": "表面（SURF）",
+    "new": "曲面（SURF）"
+   },
+   {
+    "key": "OPTISTRUCT>BCs>MFLUID",
+    "old": "液量属性",
+    "new": "流体体积属性"
+   },
+   {
+    "key": "OPTISTRUCT>BCs>SUPORT>List",
+    "old": "定义确定反应 D.O.F.在免费的身体分析中",
+    "new": "在自由体分析中定义确定的反力自由度"
+   },
+   {
+    "key": "PAM-CRASH>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "PAM-CRASH>CONSTRAINTS>CNTAC",
+    "old": "滑动和节点表面绑定界面的管理",
+    "new": "管理滑动与节点-曲面绑定界面"
+   },
+   {
+    "key": "PAM-CRASH>LOAD>HTSURF",
+    "old": "热交换表面定义关键字",
+    "new": "热交换曲面定义关键字"
+   },
+   {
+    "key": "PAM-CRASH>LOAD>RMLOAD",
+    "old": "剩余模式单位荷载定义关键字",
+    "new": "剩余模式单位载荷定义关键字"
+   },
+   {
+    "key": "PERMAS>AUXILIARIES>CONT.DETECT",
+    "old": "通讯录管理",
+    "new": "接触管理"
+   },
+   {
+    "key": "PERMAS>AUXILIARIES>CONTLOCK",
+    "old": "参考解决方案中的接触锁定",
+    "new": "参考解中的接触锁定"
+   },
+   {
+    "key": "PERMAS>AUXILIARIES>FLANGES",
+    "old": "通讯录管理",
+    "new": "接触管理"
+   },
+   {
+    "key": "PERMAS>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "PERMAS>CONSTRAINTS>CONTACT",
+    "old": "联系人的定义",
+    "new": "接触的定义"
+   },
+   {
+    "key": "PERMAS>ELEMENTs>MASSi",
+    "old": "定义集中质量元",
+    "new": "定义集中质量单元"
+   },
+   {
+    "key": "PERMAS>MPCs>ISURFACE",
+    "old": "表面耦合",
+    "new": "曲面耦合"
+   },
+   {
+    "key": "PERMAS>MPCs>PARAMETER",
+    "old": "定义对当前组件的结构括号有效的参数值",
+    "new": "定义对当前组件的结构支架有效的参数值"
+   },
+   {
+    "key": "Preparation>Create Geometry>Primitives",
+    "old": "创建基本封闭几何体积对象",
+    "new": "创建基本的封闭几何体对象"
+   },
+   {
+    "key": "RADIOSS>AUXILIARIES>INTERFC",
+    "old": "联系接口实体管理",
+    "new": "接触接口实体管理"
+   },
+   {
+    "key": "RADIOSS>AUXILIARIES>LC_POINT",
+    "old": "工况积分的创建和管理",
+    "new": "载荷工况点的创建和管理"
+   },
+   {
+    "key": "RADIOSS>AUXILIARIES>MONVOL",
+    "old": "受监控的卷管理",
+    "new": "受监控的体管理"
+   },
+   {
+    "key": "RADIOSS>LOADs>PLOAD",
+    "old": "表面单元上法向压力载荷的应用和管理",
+    "new": "在面单元上施加并管理法向压力载荷"
+   },
+   {
+    "key": "TAITHERM>AUXILIARIES>SOLVER INFO",
+    "old": "TAITHERM 解决方案参数的定义和管理",
+    "new": "TAITHERM 求解参数的定义和管理"
+   },
+   {
+    "key": "TAITHERM>AUXILIARIES>SURFACE CONDITION",
+    "old": "表面条件的定义和管理",
+    "new": "曲面条件的定义和管理"
+   },
+   {
+    "key": "SESTRA>LOAD>BEUSLO",
+    "old": "施加表面载荷",
+    "new": "施加面载荷"
+   },
+   {
+    "key": "SESTRA>LOAD>LLC",
+    "old": "定义局部荷载工况",
+    "new": "定义局部载荷工况"
+   },
+   {
+    "key": "Shell Mesh>Shell Mesh>Split2Trias",
+    "old": "将四边形壳单元拆分为三元组",
+    "new": "将四边形壳单元拆分为三角形单元"
+   },
+   {
+    "key": "Sketch 3D>Tools>Curvature Direction",
+    "old": "沿任何曲率方向创建 3D 曲线，捕获任何网格模型上的边缘和特征线",
+    "new": "沿任何曲率方向创建 3D 曲线，捕获任何网格模型上的边和特征线"
+   },
+   {
+    "key": "THESEUS>BCs>BC-HEAT",
+    "old": "定义表面热通量",
+    "new": "定义曲面热通量"
+   },
+   {
+    "key": "THESEUS>BCs>TINITFE",
+    "old": "定义有限元的初始温度",
+    "new": "定义有限元单元的初始温度"
+   },
+   {
+    "key": "IGA>Points>On Holes",
+    "old": "在壳单元修补孔上创建装配点",
+    "new": "在壳补片的孔上创建装配点"
+   },
+   {
+    "key": "TOPO>Auxiliaries>IGA>Unstructured Shell",
+    "old": "使用 BEXT 格式生成非结构化 IGA shell",
+    "new": "使用 BEXT 格式生成非结构化 IGA 壳单元"
+   },
+   {
+    "key": "TOPO>Auxiliaries>IGA>Modify",
+    "old": "修改shell补丁",
+    "new": "修改壳单元补片"
+   },
+   {
+    "key": "IGA>Shell Patch>Modify",
+    "old": "修改shell补丁",
+    "new": "修改壳单元补片"
+   },
+   {
+    "key": "TOPO>Auxiliaries>IGA>To Face",
+    "old": "将壳单元补丁转换为面",
+    "new": "将壳单元补片转换为面"
+   },
+   {
+    "key": "Geometry>Clean Up>CONS",
+    "old": "提供有关选定缺点的信息和操作",
+    "new": "提供有关选定拓扑边的信息和操作"
+   },
+   {
+    "key": "TOPO>CONS>Paste",
+    "old": "粘贴缺点",
+    "new": "粘贴拓扑边"
+   },
+   {
+    "key": "TOPO>CONS>Release",
+    "old": "发布缺点",
+    "new": "释放拓扑边"
+   },
+   {
+    "key": "TOPO>CRITERIA>ASPECT",
+    "old": "壳和体积单元的长宽比",
+    "new": "壳和体单元的长宽比"
+   },
+   {
+    "key": "TOPO>CRITERIA>JACOB",
+    "old": "壳和体积单元畸变值（雅可比）",
+    "new": "壳和体单元的畸变值（雅可比）"
+   },
+   {
+    "key": "TOPO>CRITERIA>MP.ALIG",
+    "old": "二阶壳和体积元中点对齐",
+    "new": "二阶壳和体单元的中点对齐"
+   },
+   {
+    "key": "TOPO>CRITERIA>MP.DEV",
+    "old": "二阶壳和体积元中点偏差",
+    "new": "二阶壳和体单元的中点偏差"
+   },
+   {
+    "key": "TOPO>CRITERIA>WARP",
+    "old": "壳和体积单元扭曲",
+    "new": "壳和体单元的翘曲"
+   },
+   {
+    "key": "TOPO>Faces>Project",
+    "old": "投射几何面的缺点",
+    "new": "投影几何面的拓扑边"
+   },
+   {
+    "key": "TOPO>FOCUS>Pick Mode",
+    "old": "焦点项目选项",
+    "new": "焦点项选项"
+   },
+   {
+    "key": "TOPO>Focus>UNMESHED",
+    "old": "仅保持未划分网格的宏区域或未划分网格的定义体积可见",
+    "new": "仅显示未划分网格的宏区域或未划分网格的已定义体"
+   },
+   {
+    "key": "TOPO>Hot Points>Mult.Project",
+    "old": "CONS、面或 3D 曲线上的项目热点、3D 点、焊点等",
+    "new": "将热点、3D 点、焊点等投影到拓扑边、面或 3D 曲线上"
+   },
+   {
+    "key": "TOPO>Hot Points>Release",
+    "old": "发布热点",
+    "new": "释放热点"
+   },
+   {
+    "key": "TOPO>Surfaces>Auto",
+    "old": "根据线模型自动定义表面模型",
+    "new": "根据线模型自动定义曲面模型"
+   },
+   {
+    "key": "TOPO>Surfaces>Extend",
+    "old": "扩展表面的边界",
+    "new": "扩展曲面的边界"
+   },
+   {
+    "key": "Geometry>Clean Up>Surfaces",
+    "old": "提供选定表面上的信息和操作",
+    "new": "提供选定曲面上的信息和操作"
+   },
+   {
+    "key": "TOPO>Surfaces>Reduce",
+    "old": "用更简单的或减少表面 CAD 数据替换",
+    "new": "用更简单的曲面替换，或简化曲面 CAD 数据"
+   },
+   {
+    "key": "TOPO>Surfaces>Untrim",
+    "old": "获取几何面未修剪的表面",
+    "new": "获取几何面未修剪的曲面"
+   },
+   {
+    "key": "TOPO>Surfaces>Volume",
+    "old": "创建基本封闭几何体积对象",
+    "new": "创建基本的封闭几何体对象"
+   },
+   {
+    "key": "MENUBAR>Visibility>FE-Mode",
+    "old": "显示或隐藏有限元模型项目",
+    "new": "显示或隐藏有限元模型项"
+   },
+   {
+    "key": "MENUBAR>Visibility>Image 3D",
+    "old": "显示或隐藏图像 3D 项目",
+    "new": "显示或隐藏图像 3D 项"
+   },
+   {
+    "key": "MENUBAR>Faces Draw>Joined Cons",
+    "old": "显示或隐藏已加入的缺点",
+    "new": "显示或隐藏已连接的拓扑边"
+   },
+   {
+    "key": "V.TRAPS>V.Traps>Traverse",
+    "old": "穿过体积陷阱",
+    "new": "在体积陷阱之间切换"
+   },
+   {
+    "key": "MENUBAR>FE Structure>Shells",
+    "old": "显示或隐藏未由结构表面几何定义的有限元模型壳单元",
+    "new": "显示或隐藏未由结构曲面几何定义的有限元模型壳单元"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Convert to LVR",
+    "old": "将任何体积转换为 LVR（光体积表示）网格",
+    "new": "将任意体转换为 LVR（轻量体表示）网格"
+   },
+   {
+    "key": "VOLUME MESH>Octree>Cavity",
+    "old": "创建类似体积结构的内部包裹和空腔",
+    "new": "创建类体结构的内部包裹和空腔"
+   },
+   {
+    "key": "VOLUME MESH>Octree>Size field",
+    "old": "控制表面和体网格的单元长度和生长速率",
+    "new": "控制曲面和体网格的单元长度和生长速率"
+   },
+   {
+    "key": "Volume Mesh>Structured>Decompose Map Block",
+    "old": "提供用于分解选定地图块体积的工具",
+    "new": "提供分解所选映射块体的工具"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Dual Sweep",
+    "old": "通过沿着由曲线或边界组成的两条引导线扫描，从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过沿着由曲线或边界组成的两条引导线扫描，从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Extrude",
+    "old": "通过拉伸源区域生成六面体和/或五面体体积单元",
+    "new": "通过拉伸源区域生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Glide",
+    "old": "通过沿一组选定的曲线或边界滑动，从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过沿一组选定的曲线或边界滑动，从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "Volume Mesh>Structured>Define Map Block",
+    "old": "检测地图块体积，定义流量并创建适当的面网格",
+    "new": "检测映射块体，定义流向并创建合适的面网格"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Offset",
+    "old": "通过沿垂直于单元的向量偏移，从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过沿垂直于单元的向量偏移，从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>STRUCTURED MESH>OLD MAP",
+    "old": "生成六面体和/或五面体单元的体积",
+    "new": "生成由六面体和/或五面体单元构成的体网格"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Revolute",
+    "old": "通过旋转轴和旋转角度从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过旋转轴和旋转角度从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>STRUCTURED MESH>ROTATE",
+    "old": "通过旋转轴和旋转角度从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过旋转轴和旋转角度从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Sweep",
+    "old": "通过沿着一组选定的曲线或边界进行扫描，从壳网格生成六面体和/或五面体体积单元",
+    "new": "通过沿着一组选定的曲线或边界进行扫描，从壳网格生成六面体和/或五面体单元"
+   },
+   {
+    "key": "VOLUME MESH>Structured Mesh>Translate",
+    "old": "通过平移向量从壳网格拉伸生成六面体和/或五面体体积单元",
+    "new": "通过平移向量从壳网格拉伸生成六面体和/或五面体单元"
+   },
+   {
+    "key": "Volume Mesh>Tools>Acoustic Cavity>Octree",
+    "old": "创建类似体积结构的内部包裹和空腔",
+    "new": "创建类体结构的内部包裹和空腔"
+   },
+   {
+    "key": "VOLUME MESH>Tools>Comp.Skin",
+    "old": "对皮肤修改进行自动非结构化体积重新划分网格（手动和自动）",
+    "new": "修改蒙皮后自动重划非结构化体网格（手动/自动）"
+   },
+   {
+    "key": "Volume Mesh>Tools>Solids Skin",
+    "old": "从体积单元面定义新的壳单元",
+    "new": "从体单元的面定义新的壳单元"
+   },
+   {
+    "key": "Volume Mesh>Tools>Voxel",
+    "old": "在识别的体积中创建体素网格",
+    "new": "在确定的体中创建体素网格"
+   },
+   {
+    "key": "Volume Mesh>Unstructured>HeXtreme",
+    "old": "围绕模型生成表面和六面体体积修剪网格",
+    "new": "围绕模型生成曲面网格和六面体体修剪网格"
+   },
+   {
+    "key": "VOLUME MESH>Unstructured Mesh>Hexa Interior",
+    "old": "在主体积内创建笛卡尔六面体网格以及到面网格的过渡区域",
+    "new": "在主体内创建笛卡尔六面体网格以及到面网格的过渡区"
+   },
+   {
+    "key": "VOLUME MESH>Unstructured Mesh>Hexa Poly",
+    "old": "在主体积内创建笛卡尔六面体网格以及到面网格的过渡区域（包括多面体单元）",
+    "new": "在主体内创建笛卡尔六面体网格以及到面网格的过渡区（包括多面体单元）"
+   },
+   {
+    "key": "VOLUME MESH>Unstructured Mesh>Tetra CFD",
+    "old": "用于 CFD 应用的体积实体的四面体网格生成",
+    "new": "为 CFD 应用生成体的四面体网格"
+   },
+   {
+    "key": "VOLUME MESH>Unstructured Mesh>Tetra FEM",
+    "old": "体积实体的四面体网格生成",
+    "new": "生成体的四面体网格"
+   },
+   {
+    "key": "VOLUME MESH>Unstructured Mesh>Tetra Rapid",
+    "old": "使用 TETRA 单元对体积进行网格划分",
+    "new": "使用四面体单元对体划分网格"
+   },
+   {
+    "key": "Volume Mesh>Unstructured>Thin Mesher",
+    "old": "在预定义体积实体的薄区域上生成 HEXA/PENTA 单元的恒定高度层",
+    "new": "在预定义体的薄区域上生成恒定高度的六面体/五面体单元层"
+   },
+   {
+    "key": "VOLUME MESH>Volumes>Check Definition",
+    "old": "检查选定体积对于多贴图结构化网格的适用性",
+    "new": "检查所选体是否适用于多映射结构化网格"
+   },
+   {
+    "key": "VOLUME MESH>Volumes>Define",
+    "old": "检测体积实体",
+    "new": "检测体"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Delete",
+    "old": "删除卷实体",
+    "new": "删除体"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Params",
+    "old": "打开所选卷的编辑卡",
+    "new": "打开所选体的编辑卡"
+   },
+   {
+    "key": "Volume Mesh>Volumes>Info",
+    "old": "提供所选卷的信息",
+    "new": "提供所选体的信息"
+   },
+   {
+    "key": "VOLUME MESH>Volumes>Redefine",
+    "old": "更改体积定义",
+    "new": "更改体的定义"
+   },
+   {
+    "key": "VOLUME MESH>Volumes>Remesh",
+    "old": "使用上次使用的算法重新划分定义的体积",
+    "new": "使用上次使用的算法重新划分已定义体的网格"
+   }
+  ]
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "zh_CN_Dict.py": {
+  "kind": "UI",
+  "entries": 28587,
+  "translated_or_changed": 23974,
+  "changed_pct": 83.9,
+  "with_chinese": 23839,
+  "kept_as_source": 4613,
+  "bytes": 3178614
+ },
+ "zh_CN_PyDict.py": {
+  "kind": "script",
+  "entries": 4351,
+  "translated_or_changed": 231,
+  "changed_pct": 5.3,
+  "with_chinese": 228,
+  "kept_as_source": 4120,
+  "bytes": 503408
+ },
+ "zh_CN_GuiLogDict.py": {
+  "kind": "GUI log",
+  "entries": 1287,
+  "translated_or_changed": 0,
+  "changed_pct": 0.0,
+  "with_chinese": 0,
+  "kept_as_source": 1287,
+  "bytes": 79739
+ }
+}

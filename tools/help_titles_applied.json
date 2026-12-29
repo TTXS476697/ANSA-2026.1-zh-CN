@@ -1,0 +1,572 @@
+{
+ "generated": "2026-12-29 11:36:28",
+ "titles": 229,
+ "changes": 252,
+ "added": 252,
+ "updated": 0,
+ "conflicts": [],
+ "audit": {},
+ "qm_bytes": 11599777,
+ "samples": [
+  {
+   "context": "all",
+   "source": "All\nto\nVr",
+   "old": "",
+   "new": "全部发送到 VR",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "All\nto Vr",
+   "old": "",
+   "new": "全部发送到 VR",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "All to Vr",
+   "old": "",
+   "new": "全部发送到 VR",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "All to\nVr",
+   "old": "",
+   "new": "全部发送到 VR",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size\nin\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size in Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size in Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize\nin Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size in Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size\nin Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize\nin\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize\nin Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize in Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize in Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize in\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize in Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size\nin\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size in\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size in Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size in\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size\nin Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size\nin Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize\nin\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize\nin\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size\nin Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size\nin\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize\nin\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize in\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize in Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size\nin\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon Size in\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize in\nIcon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize\nin Icon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb\nIcon\nSize\nin Icon View",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon Size in\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Bulb Icon\nSize in\nIcon\nView",
+   "old": "",
+   "new": "图标视图中灯泡图标大小",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Face,shell\nand\nSolid",
+   "old": "",
+   "new": "面、壳单元和实体单元",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Face,shell and Solid",
+   "old": "",
+   "new": "面、壳单元和实体单元",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Face,shell\nand Solid",
+   "old": "",
+   "new": "面、壳单元和实体单元",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Face,shell and\nSolid",
+   "old": "",
+   "new": "面、壳单元和实体单元",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Hbm\nto Car",
+   "old": "",
+   "new": "HBM 转整车",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Hbm\nto\nCar",
+   "old": "",
+   "new": "HBM 转整车",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Hbm to Car",
+   "old": "",
+   "new": "HBM 转整车",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Hbm to\nCar",
+   "old": "",
+   "new": "HBM 转整车",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Impactors from\nDm",
+   "old": "",
+   "new": "从 DM 导入冲击器",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Impactors\nfrom\nDm",
+   "old": "",
+   "new": "从 DM 导入冲击器",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Impactors from Dm",
+   "old": "",
+   "new": "从 DM 导入冲击器",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Impactors\nfrom Dm",
+   "old": "",
+   "new": "从 DM 导入冲击器",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment\n[save\nin Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment [save in\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment [save in Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment [save\nin Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment\n[save\nin\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment [save in Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment [save\nin\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment\n[save\nin\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment\n[save in\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment [save in\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment [save\nin\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular\nEnvironment\n[save in Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment\n[save in\nDm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment [save\nin Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment\n[save in Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Modular Environment\n[save\nin Dm]",
+   "old": "",
+   "new": "模块化环境 [保存到 DM]",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Part from\nVisible",
+   "old": "",
+   "new": "从可见项创建零件",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Part\nfrom\nVisible",
+   "old": "",
+   "new": "从可见项创建零件",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Part\nfrom Visible",
+   "old": "",
+   "new": "从可见项创建零件",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Part from Visible",
+   "old": "",
+   "new": "从可见项创建零件",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record Session in Meta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record\nSession\nin Meta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record Session\nin\nMeta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record\nSession in Meta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record Session\nin Meta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record\nSession\nin\nMeta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record Session in\nMeta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Record\nSession in\nMeta",
+   "old": "",
+   "new": "在 META 中记录会话",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Save\nin\nDm",
+   "old": "",
+   "new": "保存到 DM",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Save in\nDm",
+   "old": "",
+   "new": "保存到 DM",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Save\nin Dm",
+   "old": "",
+   "new": "保存到 DM",
+   "action": "add"
+  },
+  {
+   "context": "all",
+   "source": "Save in Dm",
+   "old": "",
+   "new": "保存到 DM",
+   "action": "add"
+  }
+ ]
+}
